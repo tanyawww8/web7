@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Галерея изображений</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="gallery">
+        <h1>Галерея изображений</h1>
+        <div class="slider">
+            <button type="button" class="arrow" id="prev" aria-label="Назад">
+                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="M15 4 7 12l8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+            <div class="viewport">
+                <ul class="track" id="track">
+          <li><img src="images/photo1.jpg" width="800" height="600" alt="Улыбающийся белый бультерьер с тёмным пятном у глаза"></li>
+          <li><img src="images/photo2.jpg" width="800" height="600" alt="Белый бультерьер лежит на траве"></li>
+          <li><img src="images/photo3.jpg" width="800" height="600" alt="Белый бультерьер сидит на траве"></li>
+          <li><img src="images/photo4.jpg" width="800" height="600" alt="Белый бультерьер стоит в профиль на дорожке"></li>
+          <li><img src="images/photo5.jpg" width="800" height="600" alt="Бультерьер лежит на скамейке"></li>
+          <li><img src="images/photo6.jpg" width="800" height="600" alt="Тигровый бультерьер на лесной дорожке"></li>
+          <li><img src="images/photo7.jpg" width="800" height="600" alt="Портрет белого бультерьера в профиль"></li>
+          <li><img src="images/photo8.jpg" width="800" height="600" alt="Бультерьер лежит на траве на фоне цветов"></li>
+                </ul>
+            </div>
+            <button type="button" class="arrow" id="next" aria-label="Вперёд">
+                <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 4 8 8-8 8" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </button>
+        </div>
+        <nav class="pager" id="pager" aria-label="Страницы галереи"></nav>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
